@@ -1,8 +1,30 @@
 ![Ovia Inc — Agent Autoloop architecture: a small scheduling kernel with pluggable event sources, agents and notification channels](docs/architecture.svg)
 
-> **Ovia Inc fork** — We maintain this fork of [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop), a lightweight automation layer that lets a command-line agent take work in the background and follow it through on its own — quietly, and surfacing a decision card to a chat channel or desktop notification only when a judgement call is needed. The design is a zero-external-dependency scheduling kernel with pluggable event sources, agents, notification channels, and delivery pipelines; any command-line agent that accepts a prompt can be wired in with one line of configuration, on one local machine, with no cloud server and no open ports.
->
-> **Story:** supervised autonomy is the operating question of our agent work — how much runs alone, and exactly where a human decision gets requested. Autoloop answers with a pattern worth studying: run everything in the background, interrupt only for decisions, and present those decisions as cards a person can settle in seconds. The fork sits on the harness shelf for evaluation beside the other agent runtimes in the collection. Upstream credit: KKKKhazix. License: MIT (see LICENSE). The upstream project is documented below (Chinese primary, English README linked at its top).
+> Fork reference note: this repository is a fork of [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop). Upstream code is unchanged from the fork point. OVIA additions are this header and the repository metadata only. Credit to KKKKhazix; the MIT licence is preserved in LICENSE.
+
+# Agent Autoloop, on the OVIA shelf
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+Agent Autoloop is a lightweight automation layer that lets a command-line agent take work in the background and follow it through on its own, quietly, surfacing a decision card to a chat channel or a desktop notification only when a judgement call is needed. The design is a scheduling kernel with zero external dependencies, plus pluggable event sources, agents, notification channels and delivery pipelines; any command-line agent that accepts a prompt can be wired in with one line of configuration, on one local machine, with no cloud server and no open ports.
+
+The seat on the shelf is supervised autonomy, the operating question of agent work: how much runs alone, and exactly where a human decision gets requested. The fit runs across the OVIA lines: agent operations borrow the pattern directly, context engineering studies how a suspended session resumes with its state intact, and the event and card mechanics speak to business intelligence and data work where a person should see a decision, not a log file. The upstream project is documented below in Chinese, with an English edition linked at its top.
+
+## Story
+
+Autoloop comes from KKKKhazix, an independent developer publishing in the open, and it answers a plain frustration: command-line agents normally need a person watching the terminal, and the work stops the moment the person walks away. The kernel built here takes the opposite shape. Work arrives as events, an agent runs one round and exits, state lives in an append-only log, and anything sensitive, deleting data, restarting a service, spending money, sending a message outward, waits for a card the owner settles in seconds.
+
+The fork joined the collection from the weekly top-repositories digest in November 2026 and sits on the harness shelf for evaluation beside the other agent runtimes we hold. What we evaluate is the pattern as much as the code: background follow-through with a human decision point that costs no running process and no tokens while it waits.
+
+## Français
+
+Ce dépôt est un fork de KKKKhazix/agent-autoloop, dont le code reste inchangé depuis le point de fork; les ajouts OVIA se limitent à cet en-tête et aux métadonnées du dépôt. OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end. Agent Autoloop est une couche d'automatisation légère qui permet à un agent en ligne de commande de prendre du travail en arrière-plan et de le suivre jusqu'au bout, en ne présentant une carte de décision que lorsqu'un jugement humain est requis. Son siège sur l'étagère est l'autonomie supervisée: le noyau de planification sans dépendance externe, les sources d'événements et les canaux de notification remplaçables, et la reprise de session à état intact en font une référence pour nos travaux sur les agents et l'ingénierie de contexte. Licence MIT conservée, crédit à KKKKhazix.
+
+## Español
+
+Este repositorio es un fork de KKKKhazix/agent-autoloop, cuyo código permanece sin cambios desde el punto de fork; las adiciones de OVIA se limitan a este encabezado y a los metadatos del repositorio. OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end. Agent Autoloop es una capa de automatización ligera que permite a un agente de línea de comandos tomar trabajo en segundo plano y seguirlo hasta el final, presentando una tarjeta de decisión solo cuando se requiere un juicio humano. Su lugar en la estantería es la autonomía supervisada: el núcleo de planificación sin dependencias externas, las fuentes de eventos y los canales de notificación intercambiables, y la reanudación de sesiones con el estado intacto lo convierten en una referencia para nuestro trabajo con agentes e ingeniería de contexto. Licencia MIT conservada, crédito a KKKKhazix.
 
 ---
 
